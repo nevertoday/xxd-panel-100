@@ -213,7 +213,7 @@ One annual membership unlocks three benefits together: **Knowledge Planet + the 
 1. **One-to-one WeChat AI learning and project support**
    Add Xiaoxiaodong on WeChat via the QR code below to discuss AI learning, tools, and real projects one to one, with practical guidance and answers. Representative questions may be organized into member resources.
 2. **A growing member prompt library**
-   The [XXD Member Prompt Library](https://vip.xiaoxiaodong.ai/) currently contains about 32,000 prompts and will keep expanding, with a goal of exceeding 100,000.
+   The [XXD Member Prompt Library](https://vip.xiaoxiaodong.ai/) currently contains about 140,000 prompts and keeps growing.
 3. **All General Skills and usage support**
    One membership covers every General Skill, with usage guidance and Q&A when you need help.
 4. **Priority for high-need requests**
