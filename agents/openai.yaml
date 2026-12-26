@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-100"
-  short_description: "民艺叙事画：把照片讲成蜡笔颗粒剪影、少量鲜色点缀的稚拙民艺小故事"
+  short_description: "浓彩大色块·油画棒干擦·市集帆布袋：把照片讲成蜡笔颗粒剪影、少量鲜色点缀的稚拙民艺小故事"
   default_prompt: "Use $xxd-panel-100 to turn my photo into Folk-Craft Narrative Painting artwork."
 
 policy:

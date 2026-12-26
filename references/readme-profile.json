@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 100｜Folk-Craft Narrative Painting: retells the subject and story of a photo as a naive, folk-inspired flat narrative illustration — simplified silhouettes and large primitive forms with gently exaggerated features, flattened perspective built from height, overlap and size, supporting objects scattered like symbols, dark areas in crayon, oil pastel or soft pencil grain that is rubbed, layered and broken so paper shows through, warm white paper, a limited palette of a few lively spot colours taken from the photo, generous whitespace and a few words in a plain folk-editorial typeface with some handwriting, placed like a sign, menu or note in the scene. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-100 or asks for folk art, naive silhouette, crayon or oil-pastel narrative illustration from a photo.",
-  "short_description": "民艺叙事画：把照片讲成蜡笔颗粒剪影、少量鲜色点缀的稚拙民艺小故事",
+  "short_description": "浓彩大色块·油画棒干擦·市集帆布袋：把照片讲成蜡笔颗粒剪影、少量鲜色点缀的稚拙民艺小故事",
   "zh-CN": {
-    "name": "民艺叙事画",
+    "name": "浓彩大色块·油画棒干擦·市集帆布袋",
+    "old_name": "民艺叙事画",
+    "open": "细腻的摄影光影全被压平，粗纸上只剩油画棒涂出的毛边大色块，空处落着歪斜英文，连严肃海报也能松下来。",
+    "points": [
+      {
+        "title": "添只黑猫压住大橙花",
+        "text": "俄语过敏海报那张，下半张用油画棒涂出大片橙花，又在左下角草丛里添了只原图没有的小黑猫。这一小坨重黑把底角压稳了，上面那朵亮橙大花摊得再开，整张画也不会发飘。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "黑影透出白纸就不端着",
+        "text": "蓝天虚化黑影那张，原图是卖关子的代言人预告，糊黑影显得神秘兮兮。下半张用油画棒厚涂人影，笔缝里透出一粒粒白纸，大黑块立刻透气，倒像本子上的随手涂鸦，一点不端着。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "蜡笔风容易画出电脑简笔画的味儿，毛病多半出在色块涂得太光。画的时候别把色块填匀，留出干擦、叠涂和透底颗粒，边缘带上一点手工误差，蜡笔的涩劲儿立刻出来。",
+    "trick_prompt": "粗纹纸油画棒平面插画，主体概括为稚拙剪影和大色块，色块不填满，留出干擦、叠涂与透底颗粒，边缘带手工误差，不用写实光影和光滑矢量。",
+    "when": "一朵特写花、两只水果、蓝天下的背影，或户外半身照，原图叠满商业字也能用。",
     "tagline": "把照片讲成一个有蜡笔颗粒、有生活感的稚拙民艺小故事。",
     "look": "主体被压成简单的剪影和大块原始形体，比例和特征可以夸张，空间是平的，靠高低、遮挡和大小讲故事，旁边的小物件像符号一样散开。深色区域用蜡笔、油画棒或粗铅笔涂出，有摩擦、叠涂和断开的地方，能透出纸底，边缘带点笨拙。底子是暖白纸，颜色只取照片里几种最鲜活的颜色，小面积点在衣服、植物、食物或焦点上。文字很少，用朴素带手工印刷误差的民艺字体，偶尔配手写，像招牌、菜单或便笺一样出现在画里。",
     "traits": ["原始化形体", "简化剪影", "平面透视", "蜡笔油画棒颗粒", "暖白纸面", "限制性鲜色"],
