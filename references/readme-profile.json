@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 100｜Folk-Craft Narrative Painting: retells the subject and story of a photo as a naive, folk-inspired flat narrative illustration — simplified silhouettes and large primitive forms with gently exaggerated features, flattened perspective built from height, overlap and size, supporting objects scattered like symbols, dark areas in crayon, oil pastel or soft pencil grain that is rubbed, layered and broken so paper shows through, warm white paper, a limited palette of a few lively spot colours taken from the photo, generous whitespace and a few words in a plain folk-editorial typeface with some handwriting, placed like a sign, menu or note in the scene. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-100 or asks for folk art, naive silhouette, crayon or oil-pastel narrative illustration from a photo.",
+  "skill_description": "XXD Panel 100｜Bold Colour Blocks · Dry Oil Pastel · Market Tote: retells the subject and story of a photo as a naive, folk-inspired flat narrative illustration — simplified silhouettes and large primitive forms with gently exaggerated features, flattened perspective built from height, overlap and size, supporting objects scattered like symbols, dark areas in crayon, oil pastel or soft pencil grain that is rubbed, layered and broken so paper shows through, warm white paper, a limited palette of a few lively spot colours taken from the photo, generous whitespace and a few words in a plain folk-editorial typeface with some handwriting, placed like a sign, menu or note in the scene. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-100 or asks for folk art, naive silhouette, crayon or oil-pastel narrative illustration from a photo.",
   "short_description": "浓彩大色块·油画棒干擦·市集帆布袋：把照片讲成蜡笔颗粒剪影、少量鲜色点缀的稚拙民艺小故事",
   "zh-CN": {
     "name": "浓彩大色块·油画棒干擦·市集帆布袋",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Folk-Craft Narrative Painting",
+    "name": "Bold Colour Blocks · Dry Oil Pastel · Market Tote",
+    "old_name": "Folk-Craft Narrative Painting",
+    "open": "Fine photographic light and shadow have been flattened away. On coarse paper, only big oil pastel shapes with ragged edges remain, with crooked English lettering in the open spaces; even a serious poster loosens up.",
+    "points": [
+      {
+        "title": "Add a black cat to anchor the orange bloom",
+        "text": "On the Russian allergy poster, the lower half shows a huge orange-red flower in rough oil pastel strokes, with a small black cat added to the grass at the lower left, where the original had none. That little patch of deep black anchors the corner, so the bright orange flower can spread wide without making the whole picture feel floaty.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "White paper lets the dark figure breathe",
+        "text": "In the blue-sky image with the blurred black figure, the original is a teaser announcing a brand ambassador, with the soft silhouette creating a mysterious mood. In the lower half, the figure is drawn in oil pastel, with tiny flecks of white paper showing through the strokes. The big black shape can breathe; it feels like a casual doodle in a notebook, easygoing and unpretentious.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Crayon-style art can look like a too-neat computer drawing. Often the problem is that the colour blocks are filled too smoothly. Leave them uneven: keep the dry crayon marks, overlapping layers and flecks of paper showing through, and let the edges wobble a little. That dry, scratchy crayon texture comes through straight away.",
+    "trick_prompt": "Flat oil pastel illustration on coarse paper, with the subject simplified into a childlike silhouette and large colour blocks. Leave the colour blocks partly unfilled, with dry oil pastel marks, overlapping layers and flecks of paper showing through. Give the edges slight hand-made irregularities; avoid realistic lighting and smooth digital vectors.",
+    "when": "Use it for a close-up flower, two pieces of fruit, a figure against a blue sky, or an outdoor half-length portrait. It can also work when the original photo is covered in commercial lettering.",
     "tagline": "Turns a photo into a small, naive folk story with crayon grain and an everyday feel.",
     "look": "The subject is pressed into simple silhouettes and big primitive shapes with exaggerated features; space is flat, told through height, overlap and size, and small supporting objects are scattered around like symbols. Dark areas are filled in crayon, oil pastel or soft pencil, rubbed, layered and broken so the paper shows through, with slightly clumsy edges. The ground is warm white paper, and only a few of the photo's liveliest colours are used, in small touches on clothes, plants, food or the focal point. Text is sparse, in a plain folk-editorial typeface with slight hand-printed errors and occasional handwriting, appearing like a sign, menu or note inside the picture.",
     "traits": ["Primitive forms", "Simplified silhouettes", "Flattened perspective", "Crayon and oil-pastel grain", "Warm white paper", "Limited bright colours"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "民芸物語絵",
-    "tagline": "写真を、クレヨンの粒子と暮らしの気配がある素朴な民芸の小さな物語にします。",
+    "name": "鮮やかな色面・オイルパステルのかすれ塗り・布トート",
+    "old_name": "民芸物語絵",
+    "open": "写真の繊細な光と影を平らにして、ざらついた紙にオイルパステルの大きな色面を描きます。縁にはかすれが残り、空いたところには少し傾いた英字。かたい印象のポスターも、ふっと肩の力が抜けます。",
+    "points": [
+      {
+        "title": "黒猫を添えて橙の花を引き締める",
+        "text": "ロシア語のアレルギーポスターでは、下半分にオイルパステルで大きな橙色の花を描き、左下の草むらには元の絵にはいなかった黒猫を加えています。小さな黒いかたまりが隅をしっかり押さえるので、上の明るい花が大きく広がっていても、画面がふわつきません。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "黒い影に紙の白が透けると、気取らない",
+        "text": "青空を背景にぼけた黒い人影が描かれた絵は、広告に登場する人物を予告するビジュアルです。ぼけた影が謎めいた雰囲気を出しています。下半分では、人影をオイルパステルで厚く塗っていますが、塗りのすき間から紙の色が粒のように見えます。大きな黒い塊にも余白が生まれ、ノートにさっと描いた落書きのような、気取らない絵になります。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "クレヨン風の絵が、いかにもデジタルな簡単イラストに見えるときは、色面をなめらかに塗りすぎているのかもしれません。色面を均一に塗りつぶさず、かすれや重ね塗り、紙の透けを残してみてください。縁に少し手仕事のゆらぎが加わると、クレヨンらしいざらりとした手触りが出てきます。",
+    "trick_prompt": "粗い紙に描く、オイルパステルの平面イラスト。主役は素朴なシルエットと大きな色面で表現し、色面は塗りつぶさず、かすれ、重ね塗り、紙の色や質感が透ける粒を残す。縁には手仕事のゆらぎを加える。写実的な光と影や、なめらかなベクター表現は使わない。",
+    "when": "花のクローズアップ、果物2つ、青空の下の後ろ姿、屋外で撮った上半身の写真に。商業的な文字が元写真にたくさん重なっていても使えます。",
+    "tagline": "写真を、クレヨンのざらりとした質感と暮らしの気配が漂う、素朴な民芸の小さな物語に仕立てます。",
     "look": "主役は単純なシルエットと大きな原始的な形に押し込まれ、比率や特徴は誇張されます。空間は平らで、高さ、重なり、大きさで物語を伝え、まわりの小物は記号のように散らばります。暗い部分はクレヨン、オイルパステル、太い鉛筆で塗られ、こすれ、重ね塗り、かすれがあって紙地がのぞき、縁は少しぎこちないままです。下地は温かみのある白い紙で、色は写真でいちばん生き生きした数色だけを、服や植物、食べ物、見どころに小さく置きます。文字は少なく、手刷りのずれがある素朴な民芸風の書体に時おり手書きを添え、看板やメニュー、メモのように絵の中にあらわれます。",
-    "traits": ["原始的な形", "簡略化したシルエット", "平面的な遠近", "クレヨンとオイルパステルの粒子", "温かな白い紙", "限られた鮮やかな色"],
+    "traits": ["原始的な形", "簡略化したシルエット", "平面的な遠近感", "クレヨンとオイルパステルの粒感", "あたたかな白い紙", "色数を絞った鮮やかな色"],
     "good": [
       "中心となる動きや関係がひとつある生活写真：料理する人、屋台、手をつないで歩く二人",
       "暮らしの気配がある場面：市場の一角、庭に干した布団、小さな店先",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "민예 서사화",
-    "tagline": "사진을 크레용 입자와 생활의 온기가 있는 소박한 민예 이야기로 바꿉니다.",
+    "name": "짙은 색면 · 오일 파스텔 드라이 터치 · 마켓 에코백",
+    "old_name": "민예 서사화",
+    "open": "사진의 섬세한 빛과 그림자를 납작하게 눌렀어요. 거친 종이 위엔 오일 파스텔의 까슬한 큰 색면만 남고, 빈 곳에 비스듬히 놓인 영어 글씨가 진지한 포스터의 분위기까지 풀어 줘요.",
+    "points": [
+      {
+        "title": "검은 고양이로 주황 꽃의 무게 잡기",
+        "text": "러시아어 알레르기 포스터 그림은 아래쪽 절반에 오일 파스텔로 커다란 주황 꽃을 그렸고, 왼쪽 아래 풀숲에는 원래 그림에 없던 작은 검은 고양이를 더했어요. 작고 묵직한 검정 덩어리가 아래 모서리를 잡아 줘요. 위의 환한 주황 꽃이 아무리 활짝 퍼져도 그림 전체가 붕 떠 보이지 않아요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "검은 실루엣에 종이 결 살리기",
+        "text": "푸른 하늘 아래 흐릿한 검은 실루엣 그림은 정체를 감춘 브랜드 모델 예고 포스터예요. 흐릿한 검은 형체가 신비로운 분위기를 내죠. 아래쪽 절반에는 사람 실루엣을 오일 파스텔로 두껍게 칠하고, 오일 파스텔 자국 사이사이로 흰 종이 결이 알갱이처럼 드문드문 비쳐요. 커다란 검정 덩어리에 숨통이 트여 공책에 끄적인 낙서처럼 편안해져요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "오일 파스텔 그림은 색면을 너무 매끈하게 채우면 컴퓨터로 그린 단순한 그림처럼 보여요. 색을 고르게 메우지 말고 드라이 터치와 겹쳐 칠한 자국, 종이 결이 비치는 부분을 남겨 보세요. 가장자리에도 손으로 그린 작은 어긋남을 두면 오일 파스텔 특유의 까슬한 맛이 살아나요.",
+    "trick_prompt": "거친 종이 질감의 오일 파스텔 평면 삽화, 주체를 서툴고 단순한 실루엣과 큰 색면으로 표현, 색면을 빈틈없이 채우지 않고 드라이 터치와 겹쳐 칠한 자국, 종이 결이 비치는 알갱이를 남김, 가장자리에 손으로 그린 듯한 작은 어긋남, 사실적인 빛과 그림자 및 매끈한 벡터 표현 제외",
+    "when": "클로즈업한 꽃 한 송이, 과일 두 개, 푸른 하늘 아래의 뒷모습, 야외 반신 사진에 잘 맞아요. 원본에 상업용 문구가 가득 겹쳐 있어도 쓸 수 있어요.",
+    "tagline": "사진을 크레용 알갱이와 생활감이 살아 있는 소박하고 서툰 민예 이야기로 풀어내요.",
     "look": "주인공은 단순한 실루엣과 커다란 원시적 형태로 눌러 담기고, 비율과 특징은 과장됩니다. 공간은 평평해서 높낮이, 겹침, 크기로 이야기를 전하고, 주변의 작은 물건들은 기호처럼 흩어집니다. 어두운 부분은 크레용, 오일 파스텔, 굵은 연필로 칠해 문지르고 덧칠하고 끊긴 자리에서 종이 바탕이 비치며, 가장자리는 조금 서툽니다. 바탕은 따뜻한 흰 종이이고, 색은 사진에서 가장 생기 있는 몇 가지만 골라 옷, 식물, 음식, 초점 부분에 작게 찍습니다. 글자는 적고, 손인쇄 같은 어긋남이 있는 소박한 민예 서체에 가끔 손글씨를 더해 간판, 메뉴, 쪽지처럼 그림 속에 나타납니다.",
-    "traits": ["원시적 형태", "단순화한 실루엣", "평면 원근", "크레용·오일 파스텔 입자", "따뜻한 흰 종이", "제한된 선명한 색"],
+    "traits": ["원초적인 형태", "단순화한 실루엣", "평면적인 원근감", "크레용과 오일 파스텔로 낸 알갱이 질감", "따뜻한 흰 종이", "색 수를 제한한 선명한 색채"],
     "good": [
       "중심 동작이나 관계가 하나 있는 생활 사진: 요리하는 사람, 길거리 음식 노점, 손잡고 걷는 두 사람",
       "생활의 기운이 있는 장면: 시장 한쪽, 마당에 넌 이불, 작은 가게 앞",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "لوحة سردية من الفنون الشعبية",
-    "tagline": "يحوّل الصورة إلى حكاية شعبية صغيرة ساذجة، بحبيبات الطباشير الشمعي وروح الحياة اليومية.",
+    "name": "كتل لونية زاهية · فرك جاف بالباستيل الزيتي · حقيبة قماشية للسوق",
+    "old_name": "لوحة سردية من الفنون الشعبية",
+    "open": "تُسطَّح كل تفاصيل الإضاءة والظلال الفوتوغرافية، ولا يبقى على الورق الخشن سوى كتل لونية كبيرة بحوافّ مشعّرة مرسومة بالباستيل الزيتي. وفي الفراغات كلمات إنجليزية مائلة، حتى الملصق الجاد يبدو أكثر عفوية.",
+    "points": [
+      {
+        "title": "قطّة سوداء تثبّت زهرة برتقالية كبيرة",
+        "text": "في ملصق الحساسية ذي الكتابة الروسية، يرسم النصف السفلي زهرة برتقالية كبيرة بالباستيل الزيتي، وتظهر بين الأعشاب في الزاوية اليسرى السفلية قطّة سوداء صغيرة لم تكن في الصورة الأصلية. تثبّت هذه البقعة السوداء الركن، فلا تبدو اللوحة طافية مهما اتسعت الزهرة البرتقالية المضيئة فوقها.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "الورق الأبيض يتسرّب عبر الصورة الظلية السوداء",
+        "text": "في لوحة الصورة الظلية السوداء الضبابية أمام السماء الزرقاء، كان الأصل إعلاناً تشويقياً عن وجه إعلاني لعلامة تجارية، وجعلت الصورة الظلية المموّهة المشهد غامضاً. في النصف السفلي، رُسمت هيئة الشخص بطبقات كثيفة من الباستيل الزيتي، وتظهر حبيبات الورق الأبيض بين ضربات اللون. هكذا يتنفّس السواد الكبير، ويبدو كخربشة عفوية في دفتر، بلا تكلّف.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "غالباً ما يجعل أسلوب الرسم بالألوان الشمعية العمل يبدو كأنه رسم رقمي بسيط؛ والسبب أن المساحات اللونية تكون ملساء أكثر من اللازم. لا تملأ المساحات بالتساوي. اترك آثار الفرك الجاف وتراكب الطبقات وحبيبات الورق الظاهرة، ودع الحواف تحمل تفاوتاً يدوياً بسيطاً؛ عندها يظهر ملمس الشمع الخشن فوراً.",
+    "trick_prompt": "رسم توضيحي مسطح بالباستيل الزيتي على ورق خشن الملمس، اختزال الموضوع إلى صورة ظلية مرسومة ببساطة طفولية وكتل لونية كبيرة، مساحات اللون غير مكتملة، مع آثار الفرك الجاف وتراكب الطبقات وحبيبات الورق الظاهرة، وحواف متفاوتة يدوياً، بلا إضاءة واقعية أو متجهات ملساء.",
+    "when": "زهرة في لقطة مقرّبة، أو ثمرتان، أو هيئة من الخلف تحت سماء زرقاء، أو صورة نصفية في الهواء الطلق؛ يصلح هذا الأسلوب أيضاً حين تكون الصورة الأصلية مغطاة بنصوص دعائية.",
+    "tagline": "تحوّل الصورة إلى حكاية فنية شعبية صغيرة مرسومة ببساطة طفولية، بحبيبات أقلام الشمع والباستيل الزيتي ودفء الحياة اليومية.",
     "look": "يُضغط العنصر في ظلال بسيطة وأشكال بدائية كبيرة بملامح مبالغ فيها؛ الفضاء مسطح، تُروى فيه الحكاية بالارتفاع والتداخل والحجم، وتتناثر الأشياء الصغيرة حوله كأنها رموز. تُملأ المساحات الداكنة بالطباشير الشمعي أو الباستيل الزيتي أو القلم الرصاص الطري، ممسوحة ومتراكبة ومتقطعة يظهر من خلالها الورق، بحواف فيها شيء من الارتباك. الأرضية ورق أبيض دافئ، ولا يُستعمل إلا عدد قليل من أكثر ألوان الصورة حيوية، بلمسات صغيرة على الثياب أو النباتات أو الطعام أو نقطة التركيز. النص قليل، بخط شعبي تحريري بسيط فيه أخطاء الطباعة اليدوية، مع خط يد أحياناً، ويظهر كلافتة أو قائمة طعام أو ورقة ملاحظة داخل المشهد.",
-    "traits": ["أشكال بدائية", "ظلال مبسطة", "منظور مسطح", "حبيبات الطباشير والباستيل الزيتي", "ورق أبيض دافئ", "ألوان زاهية محدودة"],
+    "traits": ["أشكال بدائية", "صور ظلية مبسّطة", "منظور مسطّح", "حبيبات الباستيل الزيتي وأقلام الشمع", "ورق أبيض دافئ", "ألوان زاهية محدودة"],
     "good": [
       "صور يومية فيها فعل أو علاقة محورية واحدة: شخص يطبخ، بسطة طعام في الشارع، شخصان يمشيان يداً بيد",
       "مشاهد فيها نبض الحياة: ركن في سوق، ألحفة تُنشر في فناء، واجهة دكان صغير",

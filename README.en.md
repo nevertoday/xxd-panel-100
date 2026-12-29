@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 100｜Folk-Craft Narrative Painting
+# XXD Panel 100｜Bold Colour Blocks · Dry Oil Pastel · Market Tote
 
 **Turns a photo into a small, naive folk story with crayon grain and an everyday feel.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Fine photographic light and shadow have been flattened away. On coarse paper, only big oil pastel shapes with ragged edges remain, with crooked English lettering in the open spaces; even a serious poster loosens up.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Add a black cat to anchor the orange bloom"><br><strong>Add a black cat to anchor the orange bloom</strong><br>On the Russian allergy poster, the lower half shows a huge orange-red flower in rough oil pastel strokes, with a small black cat added to the grass at the lower left, where the original had none. That little patch of deep black anchors the corner, so the bright orange flower can spread wide without making the whole picture feel floaty.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="White paper lets the dark figure breathe"><br><strong>White paper lets the dark figure breathe</strong><br>In the blue-sky image with the blurred black figure, the original is a teaser announcing a brand ambassador, with the soft silhouette creating a mysterious mood. In the lower half, the figure is drawn in oil pastel, with tiny flecks of white paper showing through the strokes. The big black shape can breathe; it feels like a casual doodle in a notebook, easygoing and unpretentious.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Crayon-style art can look like a too-neat computer drawing. Often the problem is that the colour blocks are filled too smoothly. Leave them uneven: keep the dry crayon marks, overlapping layers and flecks of paper showing through, and let the edges wobble a little. That dry, scratchy crayon texture comes through straight away.
+
+Copy this line:
+
+> Flat oil pastel illustration on coarse paper, with the subject simplified into a childlike silhouette and large colour blocks. Leave the colour blocks partly unfilled, with dry oil pastel marks, overlapping layers and flecks of paper showing through. Give the edges slight hand-made irregularities; avoid realistic lighting and smooth digital vectors.
+
+**When to use it:** Use it for a close-up flower, two pieces of fruit, a figure against a blue sky, or an outdoor half-length portrait. It can also work when the original photo is covered in commercial lettering.
+
+**Formerly:** Folk-Craft Narrative Painting<br>**Keywords:** Primitive forms · Simplified silhouettes · Flattened perspective · Crayon and oil-pastel grain · Warm white paper · Limited bright colours
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 100 prompt.
 
-- **What it looks like:** The subject is pressed into simple silhouettes and big primitive shapes with exaggerated features; space is flat, told through height, overlap and size, and small supporting objects are scattered around like symbols. Dark areas are filled in crayon, oil pastel or soft pencil, rubbed, layered and broken so the paper shows through, with slightly clumsy edges. The ground is warm white paper, and only a few of the photo's liveliest colours are used, in small touches on clothes, plants, food or the focal point. Text is sparse, in a plain folk-editorial typeface with slight hand-printed errors and occasional handwriting, appearing like a sign, menu or note inside the picture.
-- **Keywords:** Primitive forms · Simplified silhouettes · Flattened perspective · Crayon and oil-pastel grain · Warm white paper · Limited bright colours
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
